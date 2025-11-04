@@ -1,0 +1,154 @@
+body{
+	background-color: white;
+	margin-top: 0px auto;
+}
+.nav{
+				width: 100%;
+				height: 200px;
+				float: left;
+				background-color: whitesmoke;
+				margin-top: 50px;
+				margin:  10px auto 10px auto;
+				margin-bottom: 10px;
+
+
+			}
+			
+			}
+			#pop{
+				width: 290px;
+				height: 35px;
+				float: left;
+				margin-left: 10px;
+				margin-top: 25px;
+				font-family: calibri;
+			}
+			#option{
+				width: 280px;
+				height: 40px;
+				float: left;
+				margin-top: 18px;
+				margin-left: 20px;
+				border-radius: 9px;
+				font-family: calibri;
+			}
+			#supp{
+				width: 250px;
+				height: 20px;
+				float: left;
+				margin-top: 70px;
+				margin-left: 100px;
+			}
+			#sam{
+				width: 200px;
+				height: 40px;
+				float: left;
+				margin-top: 125px;
+				padding-left: 35px;
+				font-size: 28px;
+				color: #071A6A;
+				font-family: calibri;
+			}
+			#subnav{
+				width: 469px;
+				height: 20px;
+				float: left;
+				margin-top: 130px;
+				padding-left: 35px;
+			}
+			#mobile{
+				text-decoration: none;
+				margin-left: 20px;
+				font-size: 18px;
+				width: 50px;
+				height: 30px;
+				color: black;
+			}
+			#mobile:hover{
+				width: 60px;
+				height: 40px;
+				background-color: black;
+				color: white;
+				border-radius: 4px;
+			}
+			#img{
+				width: 100px;
+				height: 100px;
+				background-color: none;
+				border-radius: 50%;
+				float: right;
+		
+
+			}
+			#imga{
+				width: 100px;
+				height: 100px;
+				border-radius: 50%;
+				float: right;
+			
+			}
+			.footer{
+				width: 100%;
+				height: 1350px;
+				background-color: whitesmoke;
+				float: left;	
+
+			}
+			#and{
+				width: 300px;
+				height: 400px;
+				margin-left: 20px;
+				padding-left: 20px;
+				float: left;
+
+			}
+			#pro{
+				margin-left: 50px;
+			}
+			#app{
+				margin-top: 10px;
+			}
+			#copy{
+				width: 100%;
+				height: 50px;
+				background-color: whitesmoke;
+				float: left;
+				text-align: center;
+				font-size: 18px;
+			}
+			#copy:hover{
+				color: #041162;
+			}
+			#flow{
+				width: 100%;
+				height: 800px;
+				background-color: whitesmoke;
+				float: left;
+			}
+			#sim{
+				margin-left: 20px;
+				margin-right: 20px;
+			}
+		#about{
+			text-align: center;
+			font-family: calibri;
+			font-size: 34px;
+		}
+		#ily{
+			width: 100%;
+			height: 500px;
+			background-color: whitesmoke;
+			float: left;
+		}
+		#stud{
+			background-color: yellowgreen;
+			float: left;
+			width: 100%;
+			height: 700px;
+			
+				
+		}
+
+
+
+
